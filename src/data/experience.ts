@@ -1,0 +1,66 @@
+import type { ExperienceItem } from "@/types";
+
+export const EXPERIENCE: ExperienceItem[] = [
+  {
+    id: "cusit-lab-engineer",
+    role: "Lab Engineer (Computer Science)",
+    organization: "City University of Science and Information Technology (CUSIT)",
+    location: "Peshawar, Pakistan",
+    period: "August 2026 – Present",
+    current: true,
+    responsibilities: [
+      "Teach Database Systems, Advanced Database Systems, and Neural Networks.",
+      "Conduct practical programming laboratory sessions using Python and Java.",
+      "Guide undergraduate students in code troubleshooting, project development, and syntax debugging.",
+      "Install, configure, and maintain development environments, IDEs, and Oracle Database systems.",
+      "Prepare, administer, and evaluate weekly laboratory assignments, technical projects, and practical examinations.",
+    ],
+  },
+  {
+    id: "ncai-uet-peshawar",
+    role: "Computer Vision & Data Analysis Intern",
+    organization: "National Center of Artificial Intelligence (NCAI), UET Peshawar",
+    location: "Peshawar, Pakistan",
+    period: "October 2025 – January 2026",
+    supervisor: "Mr. Umar Sadique",
+    responsibilities: [
+      "Developed water detection and segmentation models.",
+      "Estimated water flow speed using segmentation techniques.",
+      "Developed ambulance and Rescue (Raksha) vehicle detection systems.",
+      "Worked on seat belt compliance detection.",
+      "Developed Pakistani license plate recognition using OCR.",
+      "Worked on solar panel detection.",
+      "Implemented electricity bill text extraction.",
+      "Developed appliance state detection solutions.",
+      "Contributed to time-series analysis and forecasting.",
+    ],
+  },
+  {
+    id: "codealpha-intern",
+    role: "AI & Machine Learning Intern",
+    organization: "CodeAlpha",
+    location: "Remote",
+    period: "February 2025 – April 2025",
+    responsibilities: [
+      "Designed machine learning pipelines.",
+      "Researched modern deep learning architectures.",
+      "Investigated model interpretability.",
+      "Contributed to optimization, experimentation, and deployment.",
+      "Developed preprocessing and data augmentation automation scripts.",
+    ],
+  },
+  {
+    id: "code-crush-technologies",
+    role: "AI & Python Developer",
+    organization: "Code Crush Technologies",
+    location: "Pakistan",
+    period: "December 2024 – February 2025",
+    responsibilities: [
+      "Developed AI applications using Python, Flask, and Streamlit.",
+      "Built and deployed ML/DL models.",
+      "Worked on classification, regression, and prediction tasks.",
+      "Integrated AI models into full-stack applications through REST APIs.",
+      "Improved model performance through hyperparameter tuning and dataset optimization.",
+    ],
+  },
+];

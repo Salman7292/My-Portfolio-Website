@@ -1,0 +1,25 @@
+---
+title: "Trustworthy AI for Medical Image Analysis"
+description: "Key pillars of trustworthy medical AI: calibration, uncertainty estimation, robustness, and human-centered explainability."
+date: "2026-09-10"
+tags: ["Trustworthy AI", "Medical Imaging", "Uncertainty Quantification"]
+---
+
+## Accuracy Is Necessary, Not Sufficient
+
+High classification accuracy on a held-out benchmark does not automatically make a medical imaging model suitable for clinical decision support. Real-world deployment introduces distribution shifts across scanners, hospitals, and patient populations.
+
+## Pillars of Trustworthy Medical Imaging
+
+### 1. Uncertainty Quantification and Calibration
+A trustworthy model should express calibrated confidence—knowing when it does *not* know. Techniques such as temperature scaling, Monte Carlo dropout, and deep ensembles help flag ambiguous scans for human review.
+
+### 2. Robustness Under Distribution Shift
+Models trained on a single dataset can degrade sharply when evaluated on external cohorts. Multi-dataset validation and artifact-robust training are essential to prevent shortcut learning.
+
+### 3. Transparent Explanations
+Pairing predictions with interpretable visual attributions or prototype comparisons allows clinicians to verify the basis of a recommendation rather than treating the system as an opaque oracle.
+
+## Moving Forward
+
+Building trustworthy medical AI requires co-designing accuracy, calibration, robustness, and explainability from the outset rather than retrofitting them after training.

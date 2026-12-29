@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0B1E3B"/>
+  <g opacity="0.12" stroke="#14B8A6" stroke-width="1">
+    <path d="M0 75H800M0 150H800M0 225H800M0 300H800M0 375H800"/>
+    <path d="M100 0V450M200 0V450M300 0V450M400 0V450M500 0V450M600 0V450M700 0V450"/>
+  </g>
+  <!-- Bounding Box -->
+  <path d="M275 110H245V140M525 110H555V140M275 340H245V310M525 340H555V310" stroke="#14B8A6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Head & Mask Silhouette -->
+  <circle cx="400" cy="200" r="76" stroke="#94A3B8" stroke-width="2.5"/>
+  <circle cx="372" cy="182" r="5" fill="#14B8A6"/>
+  <circle cx="428" cy="182" r="5" fill="#14B8A6"/>
+  <path d="M342 214C342 214 372 204 400 204C428 204 458 214 458 214L448 258C434 270 418 276 400 276C382 276 366 270 352 258L342 214Z" fill="#14B8A6" fill-opacity="0.22" stroke="#14B8A6" stroke-width="3"/>
+  <path d="M366 232H434M372 248H428" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <!-- Verified Check Badge -->
+  <circle cx="540" cy="130" r="22" fill="#14B8A6"/>
+  <path d="M530 130L537 137L551 122" stroke="#0B1E3B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0B1E3B"/>
+  <g opacity="0.1" stroke="#14B8A6" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800"/>
+    <path d="M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <!-- Dashboard Frame -->
+  <rect x="110" y="65" width="580" height="320" rx="16" fill="#0F2647" stroke="#1E3A5F" stroke-width="2"/>
+  <!-- Bar Chart Panel -->
+  <rect x="135" y="95" width="250" height="165" rx="10" fill="#0B1E3B" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="165" y="185" width="28" height="55" rx="4" fill="#14B8A6" fill-opacity="0.5"/>
+  <rect x="208" y="145" width="28" height="95" rx="4" fill="#14B8A6" fill-opacity="0.8"/>
+  <rect x="251" y="120" width="28" height="120" rx="4" fill="#14B8A6"/>
+  <rect x="294" y="160" width="28" height="80" rx="4" fill="#14B8A6" fill-opacity="0.65"/>
+  <rect x="337" y="135" width="28" height="105" rx="4" fill="#2DD4BF"/>
+  <!-- Line / Distribution Panel -->
+  <rect x="405" y="95" width="260" height="165" rx="10" fill="#0B1E3B" stroke="#1E3A5F" stroke-width="1.5"/>
+  <path d="M430 220C465 215 480 140 520 145C560 150 575 185 605 130C620 105 640 120 645 125" stroke="#14B8A6" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="520" cy="145" r="5" fill="#F8FAFC"/>
+  <circle cx="605" cy="130" r="5" fill="#F8FAFC"/>
+  <!-- Correlation Matrix Strip -->
+  <rect x="135" y="280" width="530" height="80" rx="10" fill="#0B1E3B" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="160" y="300" width="40" height="40" rx="6" fill="#14B8A6"/>
+  <rect x="215" y="300" width="40" height="40" rx="6" fill="#14B8A6" fill-opacity="0.45"/>
+  <rect x="270" y="300" width="40" height="40" rx="6" fill="#14B8A6" fill-opacity="0.75"/>
+  <rect x="325" y="300" width="40" height="40" rx="6" fill="#14B8A6" fill-opacity="0.25"/>
+  <rect x="380" y="300" width="40" height="40" rx="6" fill="#14B8A6" fill-opacity="0.85"/>
+  <rect x="435" y="300" width="40" height="40" rx="6" fill="#14B8A6" fill-opacity="0.5"/>
+  <rect x="490" y="300" width="40" height="40" rx="6" fill="#14B8A6" fill-opacity="0.9"/>
+  <rect x="545" y="300" width="40" height="40" rx="6" fill="#14B8A6" fill-opacity="0.35"/>
+  <rect x="600" y="300" width="40" height="40" rx="6" fill="#14B8A6"/>
+</svg>

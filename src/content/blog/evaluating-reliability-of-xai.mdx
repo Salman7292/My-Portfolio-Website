@@ -1,0 +1,28 @@
+---
+title: "Evaluating the Reliability of Explainable AI Methods"
+description: "Why generating a saliency map is not enough: key criteria and metrics for auditing faithfulness, stability, and consistency in Explainable AI."
+date: "2026-08-22"
+tags: ["Explainable AI", "Trustworthy AI", "Evaluation"]
+featured: true
+---
+
+## Beyond Visual Plausibility
+
+A common pitfall in Explainable AI (XAI) is evaluating attribution maps purely by visual inspection. An explanation that looks intuitively appealing to a human observer can still be unfaithful to the underlying model's actual computation.
+
+## Core Dimensions of Explanation Reliability
+
+### Faithfulness
+Faithfulness measures whether the features highlighted as important by an explanation method genuinely drive the model's output. Common empirical checks include:
+- **Deletion / Insertion Curves:** Progressively masking or revealing top-ranked pixels and measuring the rate of change in predicted class probability.
+- **Model Parameter Randomization Tests:** Verifying that explanations change meaningfully when network weights are randomized, rather than acting as simple edge detectors.
+
+### Stability and Consistency
+Small, semantically preserving perturbations to an input image should not produce wildly different explanations. Measuring explanation consistency under controlled noise or geometric shifts helps identify brittle attribution methods.
+
+### Clinical & Domain Alignment
+In biomedical vision, explanation parity audited against domain experts (such as radiologists) provides a grounded benchmark for whether model attention aligns with diagnostic criteria.
+
+## Conclusion
+
+Reliable XAI requires treating explanations as testable scientific hypotheses rather than decorative overlays. Combining faithfulness checks, stability metrics, and domain-expert auditing is essential for trustworthy deployment.

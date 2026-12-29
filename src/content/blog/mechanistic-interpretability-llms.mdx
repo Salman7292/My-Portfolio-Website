@@ -1,0 +1,26 @@
+---
+title: "Understanding Mechanistic Interpretability in Large Language Models"
+description: "An introduction to mechanistic interpretability, feature representations, and circuit-level analysis in transformer-based language models."
+date: "2026-09-01"
+tags: ["Mechanistic Interpretability", "Large Language Models", "Transformers"]
+featured: true
+---
+
+## From Black-Box Prompts to Internal Circuits
+
+While behavioral benchmarks evaluate *what* a Large Language Model (LLM) outputs, **mechanistic interpretability** seeks to reverse-engineer *how* those outputs are computed internally across attention heads, MLP layers, and residual streams.
+
+## Key Concepts in Transformer Interpretability
+
+### The Residual Stream
+In decoder-only transformers, layers read from and write to a shared residual stream. Viewing attention heads and MLP blocks as additive contributors to this stream allows researchers to trace information flow token by token.
+
+### Polysemanticity and Sparse Feature Representations
+Individual neurons often respond to multiple unrelated concepts (polysemanticity) due to superposition. Techniques such as sparse autoencoders (SAEs) aim to decompose dense activations into more monosemantic, human-interpretable features.
+
+### Circuit Analysis
+A **circuit** is a subgraph of model components (specific attention heads and MLP neurons) responsible for a particular capability, such as indirect object identification or factual recall. Activation patching and ablation experiments help isolate which components are causally necessary for a behavior.
+
+## Relevance to Safety and Clinical AI
+
+Understanding internal mechanisms is particularly valuable when adapting language models for sensitive domains like clinical report generation, where detecting ungrounded associations or brittle shortcuts before deployment is critical.

@@ -1,0 +1,43 @@
+---
+title: "What Is Grad-CAM and Why Does It Matter in Medical Imaging?"
+description: "An educational overview of Gradient-weighted Class Activation Mapping (Grad-CAM) and its role in visual explainability for clinical deep learning models."
+date: "2026-08-15"
+tags: ["Explainable AI", "Grad-CAM", "Medical Imaging", "Computer Vision"]
+featured: true
+---
+
+## Introduction
+
+Deep Convolutional Neural Networks (CNNs) achieve strong predictive performance on medical imaging tasks such as MRI classification and dermoscopic skin lesion analysis. However, raw classification probabilities alone do not tell a clinician *which* anatomical or pathological structures drove a prediction.
+
+Gradient-weighted Class Activation Mapping (**Grad-CAM**) addresses this gap by generating coarse spatial localization maps that highlight the regions of an input image most influential to a target class score.
+
+## How Grad-CAM Works
+
+Given a target class score `y^c` and the feature map activations `A^k` of a chosen convolutional layer (typically the final convolutional block), Grad-CAM computes:
+
+1. **Neuron Importance Weights:** Global-average-pool the gradients of `y^c` with respect to each feature map `A^k`:
+   `alpha_k^c = (1 / Z) * sum_i sum_j (d y^c / d A_{ij}^k)`
+2. **Weighted Combination & ReLU:** Combine the forward activation maps linearly using `alpha_k^c` and apply a ReLU so only features with a positive influence on class `c` are retained:
+   `L_Grad-CAM^c = ReLU(sum_k alpha_k^c * A^k)`
+
+```python
+import torch
+import torch.nn.functional as F
+
+def compute_gradcam(activations: torch.Tensor, gradients: torch.Tensor) -> torch.Tensor:
+    # Global average pooling over spatial dimensions (H, W)
+    weights = gradients.mean(dim=(2, 3), keepdim=True)
+    cam = (weights * activations).sum(dim=1, keepdim=True)
+    return F.relu(cam)
+```
+
+## Why Visual Attribution Matters in Healthcare AI
+
+- **Sanity Checking:** Reveals when a model relies on spurious artifacts (such as surgical rulers, text annotations, or scanner borders) instead of true pathology.
+- **Clinician Trust & Auditing:** Enables radiologists and dermatologists to inspect whether highlighted regions align with clinically meaningful features.
+- **Model Comparison:** Helps researchers compare post-hoc localization behavior across architectures such as EfficientNet, ResNet, and attention-based networks.
+
+## Limitations to Keep in Mind
+
+Grad-CAM produces low-resolution heatmaps constrained by the spatial resolution of the final convolutional layer and does not guarantee causal sufficiency on its own. For high-stakes medical AI, visual attribution should be paired with quantitative explanation evaluation and uncertainty estimation.

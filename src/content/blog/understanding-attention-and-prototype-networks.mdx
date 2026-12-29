@@ -1,0 +1,22 @@
+---
+title: "Understanding Attention and Prototype Networks"
+description: "Comparing attention-based interpretability and prototype-based neural architectures for inherently interpretable computer vision."
+date: "2026-10-10"
+tags: ["Prototype Networks", "Attention Models", "Explainable AI"]
+---
+
+## Post-Hoc vs. Inherently Interpretable Models
+
+While post-hoc methods like Grad-CAM explain a trained model after the fact, **inherently interpretable architectures** build transparency directly into the forward pass.
+
+## Attention-Based Interpretability
+
+Attention mechanisms assign weights across spatial regions or tokens, emphasizing salient parts of the input. Multi-scale attention modules can capture both fine-grained local textures and broader structural context in medical images.
+
+## Prototype Networks
+
+Prototype-based networks (such as ProtoPNet-style architectures) classify an input by comparing its latent patches against learned **prototypes** from training examples—enabling case-based reasoning of the form: *"This region looks like that prototypical lesion."*
+
+## Combining Efficiency and Transparency
+
+Designing lightweight attention and prototype mechanisms allows models to remain computationally efficient while offering human-understandable, auditable reasoning paths.

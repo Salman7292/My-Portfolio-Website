@@ -1,0 +1,20 @@
+---
+title: "Retrieval-Augmented Generation for Domain-Specific AI Applications"
+description: "Architecting domain-constrained RAG pipelines with vector databases, specialized embeddings, and retrieval evaluation."
+date: "2026-09-25"
+tags: ["RAG", "Large Language Models", "Vector Databases"]
+---
+
+## Grounding Language Models in Verified Knowledge
+
+General-purpose language models can hallucinate when queried on specialized or fast-evolving domains. **Retrieval-Augmented Generation (RAG)** mitigates this by retrieving relevant documents from an external vector store before generating a response.
+
+## Key Design Decisions
+
+1. **Domain-Appropriate Embeddings:** Using specialized embedding models (such as medical or domain-adapted encoders) improves semantic recall compared to generic embeddings on technical terminology.
+2. **Chunking & Metadata Filtering:** Preserving document structure and filtering by domain metadata prevents irrelevant context from diluting the prompt.
+3. **Retrieval Evaluation:** Measuring context precision, recall, and faithfulness separately from generation quality helps diagnose whether errors stem from retrieval or synthesis.
+
+## Conclusion
+
+Well-engineered RAG systems pair clean document ingestion and vector indexing (e.g., Pinecone) with strict grounding prompts and retrieval-level evaluation.

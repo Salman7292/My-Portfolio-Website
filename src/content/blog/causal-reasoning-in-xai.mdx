@@ -1,0 +1,20 @@
+---
+title: "Causal Reasoning in Explainable Artificial Intelligence"
+description: "How structural causal models and counterfactual reasoning complement correlation-based feature attribution in Explainable AI."
+date: "2026-10-02"
+tags: ["Causal Reasoning", "Explainable AI", "Causal Inference"]
+---
+
+## Correlation vs. Causation in Model Explanations
+
+Standard post-hoc attribution methods primarily capture associative sensitivity: how a model's output changes with respect to input perturbations. However, associative importance can be misled by correlated confounders in the training distribution.
+
+## What Causal Reasoning Brings to XAI
+
+- **Structural Causal Models (SCMs):** Explicitly represent assumptions about how variables interact, enabling principled reasoning under interventions (`do(X = x)`).
+- **Counterfactual Explanations:** Answer actionable questions of the form: *What minimal, realistic change to the input would have altered the model's decision?*
+- **Causal Feature Attribution:** Distinguishes direct causal drivers from spurious proxies, strengthening both robustness and interpretability.
+
+## Looking Ahead
+
+Integrating causal inference with deep learning representations is a promising direction for building AI systems whose explanations remain valid even under distribution shift.

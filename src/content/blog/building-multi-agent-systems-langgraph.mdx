@@ -1,0 +1,34 @@
+---
+title: "Building Multi-Agent AI Systems with LangGraph"
+description: "Designing stateful, specialized multi-agent workflows using StateGraph orchestration, tool routing, and persistent memory."
+date: "2026-09-18"
+tags: ["Agentic AI", "Multi-Agent Systems", "LangGraph"]
+---
+
+## Why Multi-Agent Orchestration?
+
+Single-prompt LLM pipelines often struggle when a task requires distinct domain roles—such as triage, retrieval, multimodal inspection, and structured synthesis. **Multi-agent architectures** decompose complex workflows into specialized nodes with explicit state transitions.
+
+## Core Patterns with LangGraph StateGraph
+
+### Explicit Shared State
+A typed state schema tracks conversation history, retrieved evidence, intermediate tool outputs, and routing decisions across steps.
+
+### Conditional Routing & Specialist Agents
+Instead of a rigid linear chain, a supervisor or router node inspects the current state and dispatches to the appropriate specialist (e.g., ENT vs. Dermatology consultation workflows), looping until verification criteria are met.
+
+```python
+from langgraph.graph import StateGraph, END
+
+# Conceptual StateGraph structure
+builder = StateGraph(dict)
+builder.add_node("triage", lambda s: s)
+builder.add_node("specialist", lambda s: s)
+builder.set_entry_point("triage")
+builder.add_edge("triage", "specialist")
+builder.add_edge("specialist", END)
+graph = builder.compile()
+```
+
+### Persistent Memory & Grounding
+Combining stateful orchestration with domain-constrained retrieval ensures agents maintain context across turns while anchoring responses in verified knowledge bases.
